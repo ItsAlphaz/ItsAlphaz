@@ -11,7 +11,6 @@
 <p align="center">
   <a href="https://github.com/SuperNova-Network"><img src="https://img.shields.io/badge/SuperNova--Network-Owner-blueviolet?style=flat-square&logo=github" alt="SuperNova-Network: Owner" /></a>
   <a href="https://github.com/ItsAlphaz/DeltaFront"><img src="https://img.shields.io/badge/DeltaFront-Owner-red?style=flat-square&logo=github" alt="DeltaFront: Owner" /></a>
-  <a href="https://www.youtube.com/@ItsAlphax"><img src="https://img.shields.io/badge/ItsAlphax-on%20YouTube-FF0000?style=flat-square&logo=youtube&logoColor=white" alt="ItsAlphax on YouTube" /></a>
 </p>
 
 ---
@@ -49,6 +48,14 @@ I build things for the web. I started SuperNova in 2023 as a simple proxy site, 
 - Added airstrikes, capitals and an insurgency system
 - Custom accounts, clans, leaderboards and cosmetics
 - XP, ranks, prestige and seasons
+
+### [UNGOC](https://ungoc-int.org)
+
+> A fan site for the Global Occult Coalition from the SCP universe.
+
+- I made the site, and I'm the Under-Secretary-General
+- Public archive of declassified records
+- Personnel portal for members
 
 ---
 
@@ -110,5 +117,4 @@ The SuperNova projects are built with DevDevil and the SuperNova team.
 
 <p align="center">
   <a href="https://dsc.gg/supernovaproxy"><img src="https://img.shields.io/badge/Discord-SuperNova-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord: SuperNova" /></a>
-  <a href="https://www.youtube.com/@ItsAlphax"><img src="https://img.shields.io/badge/YouTube-@ItsAlphax-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube: @ItsAlphax" /></a>
 </p>
