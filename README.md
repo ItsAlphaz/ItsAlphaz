@@ -1,32 +1,34 @@
-<h1 align="center">Hey, I'm Alphaz!</h1>
+I build things for the web. I started SuperNova in 2023 as a simple proxy site, and it grew into a full desktop that runs in your browser. Now I also work on a multiplayer strategy game and whatever else I feel like making.
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=ItsAlphaz&color=blueviolet&style=flat-square" alt="Profile views" />
-</p>
-
-<p align="center">
-  <b>Owner of SUPERNOVA | Web Developer | Game Developer</b>
-</p>
-
-<p align="center">
-  <a href="https://github.com/SuperNova-Network"><img src="https://img.shields.io/badge/SuperNova--Network-Owner-blueviolet?style=flat-square&logo=github" alt="SuperNova-Network: Owner" /></a>
-  <a href="https://github.com/ItsAlphaz/DeltaFront"><img src="https://img.shields.io/badge/DeltaFront-Owner-red?style=flat-square&logo=github" alt="DeltaFront: Owner" /></a>
-</p>
-
----
+<table>
+  <tr>
+    <td width="33%" align="center" valign="top">
+      <a href="https://github.com/SuperNova-Network/SuperNova-OS"><img src="https://raw.githubusercontent.com/SuperNova-Network/SuperNova-OS/main/docs/img/desktop.webp" alt="SuperNova OS screenshot" /></a><br />
+      <b><a href="https://github.com/SuperNova-Network/SuperNova-OS">SuperNova OS</a></b><br />
+      Web proxy with its own desktop
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="https://github.com/ItsAlphaz/DeltaFront"><img src="https://raw.githubusercontent.com/ItsAlphaz/DeltaFront/main/resources/images/GameplayScreenshot.png" alt="DeltaFront screenshot" /></a><br />
+      <b><a href="https://github.com/ItsAlphaz/DeltaFront">DeltaFront</a></b><br />
+      Multiplayer strategy game
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="https://ungoc-int.org"><img src="https://ungoc-int.org/static/img/og-image.png" alt="UNGOC screenshot" /></a><br />
+      <b><a href="https://ungoc-int.org">UNGOC</a></b><br />
+      SCP fan site
+    </td>
+  </tr>
+</table>
 
 ## About Me
 
 ```yaml
-Name:       Alphaz
 Location:   United States
 Roles:      Owner of SUPERNOVA, Developer
 Builds:     Web apps, web proxies, browser games
 OS:         Linux (CachyOS)
 Discord:    https://dsc.gg/supernovaproxy
 ```
-
-I build things for the web. I started SuperNova in 2023 as a simple proxy site, and it grew into a full desktop that runs in your browser. Now I also work on a multiplayer strategy game and whatever else I feel like making.
 
 ---
 
