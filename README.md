@@ -26,8 +26,7 @@ I build things for the web. I started SuperNova in 2023 as a simple proxy site, 
 Location:   United States
 Roles:      Owner of SUPERNOVA, Developer
 Builds:     Web apps, web proxies, browser games
-OS:         Linux (CachyOS)
-Discord:    https://dsc.gg/supernovaproxy
+Discord:    i_alphaz
 ```
 
 ---
